@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { @apply bg-slate-950 text-slate-100; }
+  body { @apply min-h-screen font-sans antialiased; }
+}
+@layer components {
+  .card          { @apply bg-slate-900 border border-slate-800 rounded-2xl p-5 shadow-xl; }
+  .btn-primary   { @apply bg-purple-600 hover:bg-purple-700 text-white font-semibold px-5 py-2.5 rounded-xl transition-all duration-200 text-sm disabled:opacity-50 disabled:cursor-not-allowed; }
+  .btn-secondary { @apply bg-slate-800 hover:bg-slate-700 text-slate-200 font-medium px-4 py-2 rounded-xl border border-slate-700 text-sm transition; }
+  .input-field   { @apply w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white placeholder-slate-500 outline-none focus:border-purple-500 transition; }
+  .select-field  { @apply w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white outline-none focus:border-purple-500 transition; }
+  .section-title { @apply text-lg font-bold text-white mb-4; }
+}
